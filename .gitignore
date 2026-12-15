@@ -1,1 +1,3 @@
 /node_modules
+# Resume source files stay local
+*.docx

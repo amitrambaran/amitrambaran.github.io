@@ -20,7 +20,7 @@ body {
   background: var(--paper);
   color: var(--ink);
   font: 1rem/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
 }
 
 h1, h2, h3, h4, p, dl, dd { margin: 0; }
@@ -179,7 +179,7 @@ a:hover { text-decoration-thickness: .15em; }
 }
 
 .highlights h2 { color: var(--lime); }
-.highlights ul, .tags, .more-projects ul { padding: 0; margin: 0; list-style: none; }
+.highlights ul, .tags { padding: 0; margin: 0; list-style: none; }
 .highlights ul { margin-top: 1rem; }
 .highlights li + li { border-top: 1px solid #587467; }
 
@@ -272,7 +272,7 @@ a:hover { text-decoration-thickness: .15em; }
 
 .project-body p { color: var(--muted); }
 .project-body .actions { width: 100%; margin-top: auto; padding-top: .6rem; gap: .4rem 1rem; }
-.project-body a, .more-projects a {
+.project-body a {
   display: inline-flex;
   align-items: center;
   min-height: 2.75rem;
@@ -289,22 +289,9 @@ a:hover { text-decoration-thickness: .15em; }
 
 .project-body .actions a:first-child:hover { background: #e3efe5; text-decoration: underline; }
 
-.more-projects { margin-top: 2.5rem; }
-.more-projects h3 { margin-bottom: .85rem; }
-
-.more-projects li {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: .55rem 1rem;
-  border-top: 1px solid var(--line);
-  padding-block: .85rem;
-}
-
-.more-projects li:last-child { border-bottom: 1px solid var(--line); }
-.more-projects li .meta { margin-top: .2rem; }
-.more-projects .actions { gap: .4rem 1.25rem; }
+.more-projects { margin-top: 1.75rem; color: var(--muted); }
+.more-projects a { color: var(--accent); font-weight: 650; }
+.about a { color: var(--accent); font-weight: 600; }
 
 .toolkit { padding: clamp(1.25rem, 3vw, 1.75rem); border: 1px solid var(--line); border-radius: 1.1rem; background: var(--paper); }
 .toolkit dt { margin-top: .85rem; color: var(--accent); font-weight: 700; }
@@ -321,13 +308,6 @@ a:hover { text-decoration-thickness: .15em; }
 .contact :focus-visible { outline-color: var(--lime); }
 
 .site-footer { padding-block: 1.25rem; border-top: 1px solid var(--line); }
-
-@media (max-width: 60rem) {
-  .more-projects li {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-}
 
 @media (max-width: 52rem) {
   .hero { grid-template-columns: minmax(0, 1fr); }

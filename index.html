@@ -8,22 +8,24 @@
     <meta name="description" content="Amit Rambaran is a Toronto-based Frontend Developer with 8+ years of experience in React, Next.js, TypeScript, and web performance." />
     <meta name="theme-color" content="#f5f8f3" />
     <link rel="canonical" href="https://amitrambaran.ca/" />
-    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-    <link rel="stylesheet" href="css/app.css?v=20261124-2" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=2" />
+    <link rel="icon" type="image/png" href="assets/favicon.png?v=2" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=2" />
+    <link rel="stylesheet" href="css/app.css?v=20261214" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="en_CA" />
     <meta property="og:url" content="https://amitrambaran.ca/" />
     <meta property="og:title" content="Amit Rambaran | Frontend Developer in Toronto" />
-    <meta property="og:description" content="Frontend development across digital payments, e-commerce, and banking, with work on Konek’s launch, Goodfood’s storefront performance, and BMO’s web experiments." />
-    <meta property="og:image" content="https://amitrambaran.ca/assets/meta.webp" />
-    <meta property="og:image:width" content="1024" />
-    <meta property="og:image:height" content="1024" />
-    <meta property="og:image:alt" content="Amit Rambaran's AR monogram in a browser window" />
+    <meta property="og:description" content="Toronto frontend developer. I’ve built checkout and onboarding for Interac’s Konek wallet, sped up Goodfood’s storefront, and run experiments on BMO’s banking pages." />
+    <meta property="og:image" content="https://amitrambaran.ca/assets/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Amit Rambaran, Frontend Developer in Toronto, with highlights from Interac, Goodfood, and BMO" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Amit Rambaran | Frontend Developer in Toronto" />
-    <meta name="twitter:description" content="Frontend work across digital payments, e-commerce, and banking." />
-    <meta name="twitter:image" content="https://amitrambaran.ca/assets/meta.webp" />
-    <meta name="twitter:image:alt" content="Amit Rambaran's AR monogram in a browser window" />
+    <meta name="twitter:description" content="Toronto frontend developer working across fintech, banking, and e-commerce." />
+    <meta name="twitter:image" content="https://amitrambaran.ca/assets/og-image.png" />
+    <meta name="twitter:image:alt" content="Amit Rambaran, Frontend Developer in Toronto, with highlights from Interac, Goodfood, and BMO" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -38,6 +40,13 @@
           "addressCountry": "CA"
         },
         "email": "mailto:amit.rambaran@gmail.com",
+        "image": "https://amitrambaran.ca/assets/og-image.png",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Toronto Metropolitan University",
+          "sameAs": "https://www.torontomu.ca/"
+        },
+        "knowsAbout": ["React", "Next.js", "TypeScript", "Angular", "Web performance", "Design systems", "Accessibility", "A/B testing"],
         "sameAs": [
           "https://www.linkedin.com/in/amitrambaran",
           "https://github.com/amitrambaran",
@@ -56,6 +65,7 @@
         <div class="nav-links">
           <a href="#experience">Experience</a>
           <a href="#portfolio">Projects</a>
+          <a href="#about">About</a>
           <a href="#contact">Contact</a>
           <a class="button button-small" href="assets/amit-rambaran-resume.pdf">Resume <span>(PDF)</span></a>
         </div>
@@ -73,10 +83,10 @@
           </p>
           <h1 id="name">Amit Rambaran</h1>
           <p class="hero-role">Frontend Developer</p>
-          <p class="hero-intro">I build fast, accessible web apps that make it easier for people to sign up, check out, and manage their accounts. I work with designers to simplify those flows and build components that teams can reuse as the product grows.</p>
+          <p class="hero-intro">For 8+ years I’ve built the flows where customers sign up, pay, and manage their accounts, most recently for Interac’s Konek wallet. My focus is speed, accessibility, and components that hold up as products grow.</p>
           <div class="actions">
-            <a class="button button-primary" href="#experience">View experience</a>
-            <a class="button" href="mailto:amit.rambaran@gmail.com">Email me</a>
+            <a class="button button-primary" href="mailto:amit.rambaran@gmail.com">Email me</a>
+            <a class="button" href="assets/amit-rambaran-resume.pdf">Resume <span>(PDF)</span></a>
           </div>
           <nav class="hero-profiles" aria-label="Profiles and newsletter">
             <a href="https://www.linkedin.com/in/amitrambaran">
@@ -91,12 +101,6 @@
               </svg>
               GitHub
             </a>
-            <a href="https://www.behance.net/amitrambaran">
-              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                <path d="M8.07 10.55c1.2 0 2.17-.97 2.17-2.17 0-1.2-.97-2.17-2.17-2.17H3.72v4.34h4.35Zm0 7.24H3.72V12.2h4.68c1.28 0 2.32 1.04 2.32 2.32 0 1.82-1.3 3.27-2.65 3.27Zm7.11-.14c0 1.21-.98 2.2-2.2 2.2h-4.8v-4.4h4.8c1.22 0 2.2.99 2.2 2.2Zm-.2-5.58h-6.8V4.15H15c2.54 0 4.6 1.98 4.6 4.42 0 1.7-.98 3.18-2.42 3.9 2.04.54 3.52 2.35 3.52 4.52 0 2.59-2.12 4.69-4.72 4.69H3V2h12c3.64 0 6.6 2.93 6.6 6.54 0 2.36-1.27 4.42-3.17 5.53 1.43.89 2.39 2.47 2.39 4.29 0 2.68-2.18 4.86-4.84 4.86H3v-3.37h12.16c.98 0 1.78-.8 1.78-1.78 0-.99-.8-1.79-1.78-1.79h-4.93v-4.2h4.75c.95 0 1.73-.77 1.73-1.72 0-.95-.78-1.73-1.73-1.73Z" />
-              </svg>
-              Behance
-            </a>
             <a href="https://smartcookienewsletter.substack.com/">
               <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                 <path d="M3 4.5A2.5 2.5 0 0 1 5.5 2h9A2.5 2.5 0 0 1 17 4.5V22l-4.5-2-4.5 2V4.5ZM19.5 4A2.5 2.5 0 0 1 22 6.5v11A2.5 2.5 0 0 1 19.5 20H18V4h1.5ZM6 7h8v1.5H6V7Zm0 3.5h8V12H6v-1.5Zm0 3.5h5V15.5H6V14Z" />
@@ -106,11 +110,11 @@
           </nav>
         </div>
         <aside class="highlights" aria-labelledby="highlights-heading">
-          <h2 class="eyebrow" id="highlights-heading">Work at a glance</h2>
+          <h2 class="eyebrow" id="highlights-heading">Highlights</h2>
           <ul role="list">
-            <li><a href="#interac"><strong>Zero</strong><span>Critical bugs after Konek’s launch<small>Interac</small></span></a></li>
-            <li><a href="#goodfood"><strong>3+ sec</strong><span>Reduction in Largest Contentful Paint<small>Goodfood</small></span></a></li>
-            <li><a href="#bmo"><strong>10M+</strong><span>Monthly users on pages I optimized<small>BMO Financial Group</small></span></a></li>
+            <li><a href="#interac"><strong>10K</strong><span>Users at Konek’s launch, with zero critical bugs<small>Interac</small></span></a></li>
+            <li><a href="#goodfood"><strong>3s+</strong><span>Faster load time (LCP) on the storefront<small>Goodfood</small></span></a></li>
+            <li><a href="#bmo"><strong>10M+</strong><span>Monthly users on the pages I tested and optimized<small>BMO Financial Group</small></span></a></li>
           </ul>
         </aside>
       </section>
@@ -128,9 +132,9 @@
               <p class="meta"><time datetime="2025-06">Jun 2025</time> – <time datetime="2026-11">Nov 2026</time></p>
             </header>
             <div>
-              <h4>Built the core flows for Konek’s launch</h4>
-              <p>I built onboarding, checkout, and profile flows for Interac’s digital wallet. Konek supported about 10,000 users at launch, with <strong>zero critical post-launch bugs</strong>.</p>
-              <p>I worked with designers to bring three Angular codebases under a shared design system and helped build an interactive Konek demo <strong>shown at four events</strong> involving Canada’s Big Five banks.</p>
+              <h4>Helped launch Interac’s Konek digital wallet</h4>
+              <p>I built its onboarding, checkout, and profile flows. Konek launched to about 10,000 users with <strong>zero critical bugs</strong>.</p>
+              <p>Working with designers, I moved three Angular codebases onto one design system. Behind the scenes, I developed data-heavy screens for an internal application that <strong>Canada’s Big Five banks</strong> use to manage clients and update certificates.</p>
               <ul class="tags" role="list" aria-label="Technologies and focus areas">
                 <li>Angular</li><li>Design systems</li><li>Onboarding &amp; checkout</li>
               </ul>
@@ -144,10 +148,9 @@
               <p class="meta"><time datetime="2021-11">Nov 2021</time> – <time datetime="2025-06">Jun 2025</time></p>
             </header>
             <div>
-              <h4>Cut storefront LCP by over three seconds</h4>
-              <p>I used code splitting, skeleton loaders, and platform upgrades to reduce Largest Contentful Paint (LCP) by <strong>more than three seconds</strong> and reduce layout shifts on high-traffic pages.</p>
-              <p>I built onboarding, checkout, and menu selection for about 100,000 customers with React, Next.js, and a backend-for-frontend architecture. I improved the sign-up flow and helped launch a Contentful-powered site, contributing to a <strong>12% increase in customer acquisition</strong>.</p>
-              <p>I also helped teams share more code between web and native apps through a monorepo.</p>
+              <h4>Built the storefront for 100,000 customers, then made it 3 seconds faster</h4>
+              <p>Onboarding, checkout, and menu selection were my core areas, running on React, Next.js, and a backend-for-frontend (BFF) layer. Improvements to sign-up and a new Contentful-powered marketing site lifted customer acquisition by <strong>12%</strong>.</p>
+              <p>Code splitting, skeleton loaders, and framework upgrades cut Largest Contentful Paint (LCP) by <strong>more than three seconds</strong> and reduced layout shift on the busiest pages. I also contributed to a monorepo that let the web and native apps share code.</p>
               <ul class="tags" role="list" aria-label="Technologies and focus areas">
                 <li>React</li><li>Next.js</li><li>Web performance</li><li>Contentful</li>
               </ul>
@@ -161,8 +164,8 @@
               <p class="meta"><time datetime="2021-05">May 2021</time> – <time datetime="2021-10">Oct 2021</time></p>
             </header>
             <div>
-              <h4>Built real-time dashboards for 20+ production operators</h4>
-              <p>I built dashboards that showed production data and tool specs to automotive operators on the factory floor. I wrote an XML query interpreter that <strong>mapped 15+ data sources to UI components</strong> and built Node.js and Express APIs to supply real-time tool specs.</p>
+              <h4>Created real-time dashboards for an automotive factory floor</h4>
+              <p>More than 20 operators relied on them for production data and tool specifications. An XML query interpreter I wrote connected <strong>15+ data sources</strong> to UI components, and Node.js/Express APIs kept those specs current on every screen.</p>
               <ul class="tags" role="list" aria-label="Technologies and focus areas">
                 <li>Node.js</li><li>Express</li><li>REST APIs</li><li>XML</li>
               </ul>
@@ -177,7 +180,7 @@
             </header>
             <div>
               <h4>Ran experiments on banking pages serving 10M+ monthly users</h4>
-              <p>I used Adobe Target and Analytics to build and measure A/B and multivariate tests. Winning tests for personalized recommendations increased click-through rates by <strong>3% on average</strong>. My work on these pages contributed to a <strong>4% increase in customer lifetime value</strong>.</p>
+              <p>Using Adobe Target and Analytics, I set up and measured A/B and multivariate tests. Winning variants for personalized recommendations raised click-through rates by an average of <strong>3%</strong>, and the program overall played a part in a <strong>4% increase in customer lifetime value</strong>.</p>
               <ul class="tags" role="list" aria-label="Technologies and focus areas">
                 <li>Adobe Target</li><li>Adobe Analytics</li><li>A/B testing</li>
               </ul>
@@ -193,11 +196,11 @@
 
         <div class="project-grid">
           <article class="project">
-            <img src="assets/earthflix.jpg" alt="Earth from orbit, the artwork for EarthFlix" loading="lazy" decoding="async" width="600" height="400" />
+            <img src="assets/earthflix.webp" alt="EarthFlix home screen with rows of movie posters grouped by genre" loading="lazy" decoding="async" width="960" height="540" />
             <div class="project-body">
               <h3>EarthFlix</h3>
               <ul class="tags" role="list" aria-label="Technologies"><li>Next.js</li><li>TypeScript</li></ul>
-              <p>I built reusable browsing views for movies and TV shows using data from an external API.</p>
+              <p>A movie and TV browser with genre carousels, search, and bookmarks, powered by an external film database API.</p>
               <div class="actions">
                 <a href="https://earthflix.vercel.app/" aria-label="Live demo for EarthFlix">Live demo</a>
                 <a href="https://github.com/amitrambaran/earthflix" aria-label="Source code for EarthFlix">Source code</a>
@@ -206,11 +209,11 @@
           </article>
 
           <article class="project">
-            <img src="assets/twedsa.webp" alt="T Weds A wedding website" loading="lazy" decoding="async" width="1023" height="655" />
+            <img src="assets/twedsa.webp" alt="T Weds A home screen: a gold-on-green wedding invitation with event dates, venues, a countdown timer, and an RSVP button" loading="lazy" decoding="async" width="1023" height="655" />
             <div class="project-body">
               <h3>T Weds A</h3>
               <ul class="tags" role="list" aria-label="Technologies"><li>Next.js</li><li>JavaScript</li></ul>
-              <p>A wedding site where guests can RSVP, check the schedule, and find venue details on their phones.</p>
+              <p>The website for my own wedding: mobile-first, with RSVPs, a live countdown, the schedule, and venue details.</p>
               <div class="actions">
                 <a href="https://twedsa.vercel.app/" aria-label="Live demo for T Weds A">Live demo</a>
                 <a href="https://github.com/amitrambaran/twedsa" aria-label="Source code for T Weds A">Source code</a>
@@ -219,57 +222,30 @@
           </article>
         </div>
 
-        <section class="more-projects" aria-labelledby="more-projects-heading">
-          <h3 id="more-projects-heading">More projects</h3>
-          <ul role="list">
-            <li>
-              <div><h4>TrillaVibes</h4><p class="meta">Music production site with CSS animation</p></div>
-              <div class="actions">
-                <a href="https://amitrambaran.ca/trillavibes/" aria-label="Live demo for TrillaVibes">Live demo</a>
-                <a href="https://github.com/amitrambaran/trillavibes" aria-label="Source code for TrillaVibes">Source code</a>
-              </div>
-            </li>
-            <li>
-              <div><h4>PicMi</h4><p class="meta">Image search powered by the Unsplash API</p></div>
-              <div class="actions">
-                <a href="https://picmi.netlify.app/" aria-label="Live demo for PicMi">Live demo</a>
-                <a href="https://github.com/amitrambaran/picture-search" aria-label="Source code for PicMi">Source code</a>
-              </div>
-            </li>
-            <li>
-              <div><h4>Acme Locations</h4><p class="meta">React directory built from location data</p></div>
-              <div class="actions">
-                <a href="https://amitrambaran.ca/acme-locations/" aria-label="Live demo for Acme Locations">Live demo</a>
-                <a href="https://github.com/amitrambaran/acme-locations" aria-label="Source code for Acme Locations">Source code</a>
-              </div>
-            </li>
-            <li>
-              <div><h4>WeatherMe</h4><p class="meta">Current weather and a five-day forecast from OpenWeatherMap</p></div>
-              <div class="actions">
-                <a href="https://amitrambaran.ca/weather-app/" aria-label="Live demo for WeatherMe">Live demo</a>
-                <a href="https://github.com/amitrambaran/weather-app" aria-label="Source code for WeatherMe">Source code</a>
-              </div>
-            </li>
-          </ul>
-        </section>
+        <p class="more-projects">Older experiments, including a weather app, an image search, and a music producer’s landing page, are on <a href="https://github.com/amitrambaran">GitHub</a>.</p>
       </section>
 
       <section class="section about" id="about" aria-labelledby="about-heading">
         <div class="container about-grid">
           <div>
             <h2 id="about-heading">About me</h2>
-            <p>I built my first website as a child to share video game walkthroughs. Friends and referrals led to websites for small businesses, and that hobby grew into a career in frontend development.</p>
-            <p>Since then, I’ve spent 8+ years working across fintech, banking, and e-commerce. I enjoy tracing what makes a page slow and figuring out what belongs in a shared design system, especially when several teams need to build on it.</p>
+            <p>My first website, built as a kid, shared video game walkthroughs. That turned into sites for friends and local businesses, then a computer science degree from Toronto Metropolitan University, and eventually a career.</p>
+            <p>What I enjoy most are problems with a clear before and after: a slow page sped up, a confusing sign-up simplified, or scattered components pulled into one system.</p>
+            <p>On the side, I write <a href="https://smartcookienewsletter.substack.com/">The Smart Cookie</a>, a newsletter about software, AI, and life as a developer.</p>
           </div>
           <div class="toolkit">
             <h3>Tools I work with</h3>
             <dl>
               <dt>Frontend</dt>
               <dd>React, Next.js, TypeScript, JavaScript, Angular, HTML, CSS, Tailwind CSS</dd>
-              <dt>State &amp; APIs</dt>
+              <dt>State, data &amp; backend</dt>
               <dd>Redux, NgRx, Node.js, REST, GraphQL</dd>
+              <dt>Accessibility</dt>
+              <dd>WCAG AA, screen-reader and keyboard testing, colour contrast, axe, Lighthouse</dd>
               <dt>Testing &amp; monitoring</dt>
               <dd>Jest, Cypress, New Relic</dd>
+              <dt>Design</dt>
+              <dd>Photoshop</dd>
             </dl>
           </div>
         </div>
@@ -279,7 +255,7 @@
         <div class="container contact-layout">
           <div>
             <h2 id="contact-heading">Let’s talk</h2>
-            <p>I’m open to frontend developer roles on teams building customer-facing products.</p>
+            <p>Currently looking for a frontend role on a team building products people use every day. Based in Toronto.</p>
           </div>
           <div class="actions">
             <a class="button button-primary" href="mailto:amit.rambaran@gmail.com">amit.rambaran@gmail.com</a>
@@ -294,6 +270,7 @@
       <div class="container footer-content">
         <a href="#header" class="wordmark">Amit Rambaran</a>
         <div class="nav-links">
+          <a href="mailto:amit.rambaran@gmail.com">Email</a>
           <a href="https://github.com/amitrambaran">GitHub</a>
           <a href="https://www.linkedin.com/in/amitrambaran">LinkedIn</a>
           <a href="https://www.behance.net/amitrambaran">Behance</a>
