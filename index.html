@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-CA">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -8,51 +8,53 @@
     <meta name="description" content="Amit Rambaran is a Toronto-based Frontend Developer with 8+ years of experience in React, Next.js, TypeScript, and web performance." />
     <meta name="theme-color" content="#f5f8f3" />
     <link rel="canonical" href="https://amitrambaran.ca/" />
-    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=2" />
-    <link rel="icon" type="image/png" href="assets/favicon.png?v=2" />
-    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=2" />
-    <link rel="stylesheet" href="css/app.css?v=20261214" />
+    <link rel="icon" href="favicon.ico" sizes="32x32" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="stylesheet" href="css/app.css?v=20261218d" />
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Amit Rambaran" />
     <meta property="og:locale" content="en_CA" />
     <meta property="og:url" content="https://amitrambaran.ca/" />
     <meta property="og:title" content="Amit Rambaran | Frontend Developer in Toronto" />
     <meta property="og:description" content="Toronto frontend developer. I’ve built checkout and onboarding for Interac’s Konek wallet, sped up Goodfood’s storefront, and run experiments on BMO’s banking pages." />
-    <meta property="og:image" content="https://amitrambaran.ca/assets/og-image.png" />
+    <meta property="og:image" content="https://amitrambaran.ca/assets/og-image.png?v=2" />
+    <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Amit Rambaran, Frontend Developer in Toronto, with highlights from Interac, Goodfood, and BMO" />
+    <meta property="og:image:alt" content="Amit Rambaran, Frontend Developer in Toronto working in React, Next.js, and TypeScript, with highlights from Interac, Goodfood, and BMO" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Amit Rambaran | Frontend Developer in Toronto" />
-    <meta name="twitter:description" content="Toronto frontend developer working across fintech, banking, and e-commerce." />
-    <meta name="twitter:image" content="https://amitrambaran.ca/assets/og-image.png" />
-    <meta name="twitter:image:alt" content="Amit Rambaran, Frontend Developer in Toronto, with highlights from Interac, Goodfood, and BMO" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Amit Rambaran",
-        "url": "https://amitrambaran.ca/",
-        "jobTitle": "Frontend Developer",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Toronto",
-          "addressRegion": "ON",
-          "addressCountry": "CA"
-        },
-        "email": "mailto:amit.rambaran@gmail.com",
-        "image": "https://amitrambaran.ca/assets/og-image.png",
-        "alumniOf": {
-          "@type": "CollegeOrUniversity",
-          "name": "Toronto Metropolitan University",
-          "sameAs": "https://www.torontomu.ca/"
-        },
-        "knowsAbout": ["React", "Next.js", "TypeScript", "Angular", "Web performance", "Design systems", "Accessibility", "A/B testing"],
-        "sameAs": [
-          "https://www.linkedin.com/in/amitrambaran",
-          "https://github.com/amitrambaran",
-          "https://www.behance.net/amitrambaran",
-          "https://smartcookienewsletter.substack.com/"
-        ]
+        "@type": "ProfilePage",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Amit Rambaran",
+          "url": "https://amitrambaran.ca/",
+          "jobTitle": "Frontend Developer",
+          "description": "Frontend developer in Toronto with 8+ years of experience in React, Next.js, and TypeScript.",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Toronto",
+            "addressRegion": "ON",
+            "addressCountry": "CA"
+          },
+          "email": "mailto:amit.rambaran@gmail.com",
+          "image": "https://amitrambaran.ca/assets/og-image.png",
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Toronto Metropolitan University",
+            "sameAs": "https://www.torontomu.ca/"
+          },
+          "knowsAbout": ["React", "Next.js", "TypeScript", "Angular", "Web performance", "Design systems", "Accessibility", "A/B testing"],
+          "sameAs": [
+            "https://www.linkedin.com/in/amitrambaran",
+            "https://github.com/amitrambaran",
+            "https://www.behance.net/amitrambaran",
+            "https://smartcookienewsletter.substack.com/"
+          ]
+        }
       }
     </script>
   </head>
@@ -60,20 +62,28 @@
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
-      <nav class="container navigation" aria-label="Main navigation">
-        <a class="wordmark" href="#header">Amit Rambaran</a>
-        <div class="nav-links">
+      <nav class="container navigation" aria-label="Main">
+        <a class="wordmark" href="#top">Amit Rambaran</a>
+        <div class="mobile-actions">
+          <a class="button button-small" href="assets/amit-rambaran-resume.pdf">Resume <span class="file-type">(PDF)</span></a>
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" hidden>
+            <svg class="icon-menu" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3.75 6.75h16.5v1.5H3.75v-1.5Zm0 4.5h16.5v1.5H3.75v-1.5Zm0 4.5h16.5v1.5H3.75v-1.5Z" /></svg>
+            <svg class="icon-close" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6.53 5.47 12 10.94l5.47-5.47 1.06 1.06L13.06 12l5.47 5.47-1.06 1.06L12 13.06l-5.47 5.47-1.06-1.06L10.94 12 5.47 6.53l1.06-1.06Z" /></svg>
+            <span class="visually-hidden">Menu</span>
+          </button>
+        </div>
+        <div class="nav-links" id="site-menu">
           <a href="#experience">Experience</a>
-          <a href="#portfolio">Projects</a>
+          <a href="#projects">Projects</a>
           <a href="#about">About</a>
           <a href="#contact">Contact</a>
-          <a class="button button-small" href="assets/amit-rambaran-resume.pdf">Resume <span>(PDF)</span></a>
+          <a class="button button-small nav-resume" href="assets/amit-rambaran-resume.pdf">Resume <span class="file-type">(PDF)</span></a>
         </div>
       </nav>
     </header>
 
     <main id="main-content" tabindex="-1">
-      <section class="container hero" id="header" aria-labelledby="name">
+      <section class="container hero" id="top" aria-labelledby="name">
         <div>
           <p class="eyebrow hero-location">
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
@@ -83,10 +93,10 @@
           </p>
           <h1 id="name">Amit Rambaran</h1>
           <p class="hero-role">Frontend Developer</p>
-          <p class="hero-intro">For 8+ years I’ve built the flows where customers sign up, pay, and manage their accounts, most recently for Interac’s Konek wallet. My focus is speed, accessibility, and components that hold up as products grow.</p>
+          <p class="hero-intro">For 8+ years I’ve built the flows where customers sign up, pay, and manage their accounts, most recently for Interac’s Konek wallet. I primarily work with React, Next.js, and TypeScript, with a focus on speed, accessibility, and components that hold up as products grow.</p>
           <div class="actions">
-            <a class="button button-primary" href="mailto:amit.rambaran@gmail.com">Email me</a>
-            <a class="button" href="assets/amit-rambaran-resume.pdf">Resume <span>(PDF)</span></a>
+            <!--email_off--><a class="button button-primary" href="mailto:amit.rambaran@gmail.com">Email me</a><!--/email_off-->
+            <a class="button" href="assets/amit-rambaran-resume.pdf">Resume <span class="file-type">(PDF)</span></a>
           </div>
           <nav class="hero-profiles" aria-label="Profiles and newsletter">
             <a href="https://www.linkedin.com/in/amitrambaran">
@@ -134,9 +144,10 @@
             <div>
               <h4>Helped launch Interac’s Konek digital wallet</h4>
               <p>I built its onboarding, checkout, and profile flows. Konek launched to about 10,000 users with <strong>zero critical bugs</strong>.</p>
-              <p>Working with designers, I moved three Angular codebases onto one design system. Behind the scenes, I developed data-heavy screens for an internal application that <strong>Canada’s Big Five banks</strong> use to manage clients and update certificates.</p>
+              <p>I also developed and maintained the frontend of an <strong>AI application</strong> in React and Next.js, working with an outside vendor to define requirements and build reusable components.</p>
+              <p>With designers, I worked on a rebrand that brought three Angular codebases, both customer-facing and internal, onto one design system. I also built data-heavy screens for an internal application that <strong>Canada’s Big Five banks</strong> use to manage clients and update certificates.</p>
               <ul class="tags" role="list" aria-label="Technologies and focus areas">
-                <li>Angular</li><li>Design systems</li><li>Onboarding &amp; checkout</li>
+                <li>Angular</li><li>React</li><li>Next.js</li><li>TypeScript</li><li>Design systems</li>
               </ul>
             </div>
           </article>
@@ -148,9 +159,9 @@
               <p class="meta"><time datetime="2021-11">Nov 2021</time> – <time datetime="2025-06">Jun 2025</time></p>
             </header>
             <div>
-              <h4>Built the storefront for 100,000 customers, then made it 3 seconds faster</h4>
-              <p>Onboarding, checkout, and menu selection were my core areas, running on React, Next.js, and a backend-for-frontend (BFF) layer. Improvements to sign-up and a new Contentful-powered marketing site lifted customer acquisition by <strong>12%</strong>.</p>
-              <p>Code splitting, skeleton loaders, and framework upgrades cut Largest Contentful Paint (LCP) by <strong>more than three seconds</strong> and reduced layout shift on the busiest pages. I also contributed to a monorepo that let the web and native apps share code.</p>
+              <h4>Cut storefront load times by more than 3 seconds</h4>
+              <p>I built onboarding, checkout, and menu selection with React, Next.js, and a backend-for-frontend (BFF) layer. Sign-up funnel improvements and a new Contentful-powered website helped lift customer acquisition by <strong>12%</strong>.</p>
+              <p>Server-side rendering, code splitting, skeleton loaders, and platform upgrades cut Largest Contentful Paint (LCP) by <strong>more than three seconds</strong> and reduced layout shift on the busiest pages. I also contributed to a monorepo that let the web and native apps share code.</p>
               <ul class="tags" role="list" aria-label="Technologies and focus areas">
                 <li>React</li><li>Next.js</li><li>Web performance</li><li>Contentful</li>
               </ul>
@@ -165,7 +176,7 @@
             </header>
             <div>
               <h4>Created real-time dashboards for an automotive factory floor</h4>
-              <p>More than 20 operators relied on them for production data and tool specifications. An XML query interpreter I wrote connected <strong>15+ data sources</strong> to UI components, and Node.js/Express APIs kept those specs current on every screen.</p>
+              <p>More than 20 operators relied on them for production data and tool specifications. I wrote an XML query interpreter that mapped <strong>15+ data sources</strong> to UI components, and built Node.js and Express APIs that kept those specs current on every screen.</p>
               <ul class="tags" role="list" aria-label="Technologies and focus areas">
                 <li>Node.js</li><li>Express</li><li>REST APIs</li><li>XML</li>
               </ul>
@@ -180,7 +191,7 @@
             </header>
             <div>
               <h4>Ran experiments on banking pages serving 10M+ monthly users</h4>
-              <p>Using Adobe Target and Analytics, I set up and measured A/B and multivariate tests. Winning variants for personalized recommendations raised click-through rates by an average of <strong>3%</strong>, and the program overall played a part in a <strong>4% increase in customer lifetime value</strong>.</p>
+              <p>Using Adobe Target and Analytics, I set up and measured A/B and multivariate tests. Winning variants for personalized recommendations raised click-through rates by an average of <strong>3%</strong>, and the testing program contributed to a <strong>4% increase in customer lifetime value</strong>.</p>
               <ul class="tags" role="list" aria-label="Technologies and focus areas">
                 <li>Adobe Target</li><li>Adobe Analytics</li><li>A/B testing</li>
               </ul>
@@ -189,18 +200,18 @@
         </div>
       </section>
 
-      <section class="container section" id="portfolio" aria-labelledby="projects-heading">
+      <section class="container section" id="projects" aria-labelledby="projects-heading">
         <header class="section-heading">
-          <h2 id="projects-heading">Selected projects</h2>
+          <h2 id="projects-heading">Side projects</h2>
         </header>
 
         <div class="project-grid">
           <article class="project">
-            <img src="assets/earthflix.webp" alt="EarthFlix home screen with rows of movie posters grouped by genre" loading="lazy" decoding="async" width="960" height="540" />
+            <img src="assets/earthflix-560.webp" srcset="assets/earthflix-560.webp 560w, assets/earthflix.webp 960w" sizes="(max-width: 38rem) calc(100vw - 2rem), (max-width: 75rem) calc(50vw - 3.5rem), 34rem" alt="EarthFlix home screen with rows of movie posters grouped by genre" loading="lazy" decoding="async" width="960" height="540" />
             <div class="project-body">
               <h3>EarthFlix</h3>
-              <ul class="tags" role="list" aria-label="Technologies"><li>Next.js</li><li>TypeScript</li></ul>
-              <p>A movie and TV browser with genre carousels, search, and bookmarks, powered by an external film database API.</p>
+              <ul class="tags" role="list" aria-label="Technologies"><li>Next.js</li><li>TypeScript</li><li>Jest</li></ul>
+              <p>A movie browser with genre carousels, search, detail pages, and bookmarks saved in the browser. Key components are tested with Jest and React Testing Library.</p>
               <div class="actions">
                 <a href="https://earthflix.vercel.app/" aria-label="Live demo for EarthFlix">Live demo</a>
                 <a href="https://github.com/amitrambaran/earthflix" aria-label="Source code for EarthFlix">Source code</a>
@@ -209,11 +220,11 @@
           </article>
 
           <article class="project">
-            <img src="assets/twedsa.webp" alt="T Weds A home screen: a gold-on-green wedding invitation with event dates, venues, a countdown timer, and an RSVP button" loading="lazy" decoding="async" width="1023" height="655" />
+            <img src="assets/twedsa-560.webp" srcset="assets/twedsa-560.webp 560w, assets/twedsa.webp 1023w" sizes="(max-width: 38rem) calc(100vw - 2rem), (max-width: 75rem) calc(50vw - 3.5rem), 34rem" alt="T Weds A home screen: a gold-on-green wedding invitation with event dates, venues, a countdown timer, and an RSVP button" loading="lazy" decoding="async" width="1023" height="655" />
             <div class="project-body">
               <h3>T Weds A</h3>
-              <ul class="tags" role="list" aria-label="Technologies"><li>Next.js</li><li>JavaScript</li></ul>
-              <p>The website for my own wedding: mobile-first, with RSVPs, a live countdown, the schedule, and venue details.</p>
+              <ul class="tags" role="list" aria-label="Technologies"><li>Next.js</li><li>TypeScript</li></ul>
+              <p>The website for my own wedding in August 2025. Guests could RSVP, add events to their calendars, and find venue details from their phones.</p>
               <div class="actions">
                 <a href="https://twedsa.vercel.app/" aria-label="Live demo for T Weds A">Live demo</a>
                 <a href="https://github.com/amitrambaran/twedsa" aria-label="Source code for T Weds A">Source code</a>
@@ -229,7 +240,7 @@
         <div class="container about-grid">
           <div>
             <h2 id="about-heading">About me</h2>
-            <p>My first website, built as a kid, shared video game walkthroughs. That turned into sites for friends and local businesses, then a computer science degree from Toronto Metropolitan University, and eventually a career.</p>
+            <p>I built my first website as a kid to share video game walkthroughs. That led to sites for friends and local businesses, a computer science degree from Toronto Metropolitan University, and eventually a career.</p>
             <p>What I enjoy most are problems with a clear before and after: a slow page sped up, a confusing sign-up simplified, or scattered components pulled into one system.</p>
             <p>On the side, I write <a href="https://smartcookienewsletter.substack.com/">The Smart Cookie</a>, a newsletter about software, AI, and life as a developer.</p>
           </div>
@@ -239,47 +250,77 @@
               <dt>Frontend</dt>
               <dd>React, Next.js, TypeScript, JavaScript, Angular, HTML, CSS, Tailwind CSS</dd>
               <dt>State, data &amp; backend</dt>
-              <dd>Redux, NgRx, Node.js, REST, GraphQL</dd>
+              <dd>Redux, NgRx, Node.js, Express, REST, GraphQL</dd>
+              <dt>Testing &amp; monitoring</dt>
+              <dd>Jest, React Testing Library, Cypress, New Relic</dd>
               <dt>Accessibility</dt>
               <dd>WCAG AA, screen-reader and keyboard testing, colour contrast, axe, Lighthouse</dd>
-              <dt>Testing &amp; monitoring</dt>
-              <dd>Jest, Cypress, New Relic</dd>
+              <dt>Build &amp; deploy</dt>
+              <dd>Git, Webpack, Jenkins</dd>
               <dt>Design</dt>
               <dd>Photoshop</dd>
             </dl>
           </div>
         </div>
       </section>
-
-      <section class="section contact" id="contact" aria-labelledby="contact-heading">
-        <div class="container contact-layout">
-          <div>
-            <h2 id="contact-heading">Let’s talk</h2>
-            <p>Currently looking for a frontend role on a team building products people use every day. Based in Toronto.</p>
-          </div>
-          <div class="actions">
-            <a class="button button-primary" href="mailto:amit.rambaran@gmail.com">amit.rambaran@gmail.com</a>
-            <a class="button" href="https://www.linkedin.com/in/amitrambaran">LinkedIn</a>
-            <a class="button" href="assets/amit-rambaran-resume.pdf">Resume <span>(PDF)</span></a>
-          </div>
-        </div>
-      </section>
     </main>
 
-    <footer class="site-footer">
-      <div class="container footer-content">
-        <a href="#header" class="wordmark">Amit Rambaran</a>
-        <div class="nav-links">
-          <a href="mailto:amit.rambaran@gmail.com">Email</a>
-          <a href="https://github.com/amitrambaran">GitHub</a>
-          <a href="https://www.linkedin.com/in/amitrambaran">LinkedIn</a>
-          <a href="https://www.behance.net/amitrambaran">Behance</a>
-          <a href="https://smartcookienewsletter.substack.com/">Newsletter</a>
+    <footer class="site-footer contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-layout">
+          <div>
+            <h2 id="contact-heading">Let’s talk</h2>
+            <p>I’m looking for a frontend-focused role on a team that builds products people use every day. I’m based in Toronto, and email is the quickest way to reach me.</p>
+          </div>
+          <div class="actions">
+            <!--email_off--><a class="button button-primary" href="mailto:amit.rambaran@gmail.com">amit.rambaran@gmail.com</a><!--/email_off-->
+            <a class="button" href="https://www.linkedin.com/in/amitrambaran">LinkedIn</a>
+            <a class="button" href="assets/amit-rambaran-resume.pdf">Resume <span class="file-type">(PDF)</span></a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p class="colophon">Hand-coded in HTML and CSS. <a href="https://github.com/amitrambaran/amitrambaran.github.io">View the source</a>.</p>
+          <div class="nav-links">
+            <a href="https://github.com/amitrambaran">GitHub</a>
+            <a href="https://www.behance.net/amitrambaran">Behance</a>
+            <a href="https://smartcookienewsletter.substack.com/">Newsletter</a>
+            <a href="#top">Back to top</a>
+          </div>
         </div>
       </div>
     </footer>
 
     <script>
+      // Mobile menu. Without JavaScript the links simply stay visible.
+      (() => {
+        const nav = document.querySelector(".navigation");
+        const toggle = nav.querySelector(".menu-toggle");
+        const menu = document.getElementById("site-menu");
+        const mobile = window.matchMedia("(max-width: 40rem)");
+
+        function setOpen(open) {
+          toggle.setAttribute("aria-expanded", String(open));
+          nav.classList.toggle("menu-open", open);
+        }
+
+        nav.classList.add("has-menu");
+        toggle.hidden = false;
+        toggle.addEventListener("click", () => setOpen(!nav.classList.contains("menu-open")));
+        menu.addEventListener("click", (event) => {
+          if (event.target.closest("a")) setOpen(false);
+        });
+        document.addEventListener("click", (event) => {
+          if (!nav.contains(event.target)) setOpen(false);
+        });
+        document.addEventListener("keydown", (event) => {
+          if (event.key === "Escape" && nav.classList.contains("menu-open")) {
+            setOpen(false);
+            toggle.focus();
+          }
+        });
+        mobile.addEventListener("change", () => setOpen(false));
+      })();
+
       window.addEventListener("load", () => {
         function loadAnalytics() {
           const script = document.createElement("script");

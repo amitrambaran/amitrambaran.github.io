@@ -1,3 +1,8 @@
-/node_modules
 # Resume source files stay local
 *.docx
+
+# Local tooling and OS clutter
+/node_modules
+.DS_Store
+Thumbs.db
+desktop.ini

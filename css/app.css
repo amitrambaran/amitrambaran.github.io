@@ -25,13 +25,15 @@ body {
 
 h1, h2, h3, h4, p, dl, dd { margin: 0; }
 h1, h2, h3, h4 { line-height: 1.12; }
+h2, h3, h4 { text-wrap: balance; }
 h2 { font-size: clamp(2rem, 4vw, 3.2rem); letter-spacing: -.045em; }
 h3 { font-size: 1.45rem; letter-spacing: -.035em; }
 h4 { font-size: 1.2rem; letter-spacing: -.02em; }
-p { max-width: 65ch; }
+p { max-width: 65ch; text-wrap: pretty; }
 a { color: inherit; text-underline-offset: .24em; }
 a:hover { text-decoration-thickness: .15em; }
 :focus-visible { outline: 2px solid #337f5d; outline-offset: 4px; }
+#main-content:focus { outline: none; }
 .highlights :focus-visible { outline-color: var(--lime); }
 
 .container {
@@ -60,20 +62,30 @@ a:hover { text-decoration-thickness: .15em; }
   background: var(--paper);
 }
 
-.navigation, .footer-content, .nav-links, .actions {
+.navigation, .footer-bottom, .nav-links, .actions {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: .75rem 1.4rem;
 }
 
-.navigation, .footer-content { justify-content: space-between; }
+.navigation, .footer-bottom { justify-content: space-between; }
 .navigation { min-height: 4.25rem; padding-block: .5rem; }
 .wordmark { font-weight: 750; text-decoration: none; }
 .nav-links { font-size: .9rem; font-weight: 600; }
 .nav-links a { display: inline-flex; align-items: center; min-height: 2.75rem; }
 .nav-links a:not(.button) { text-decoration: none; }
 .nav-links a:not(.button):hover, .wordmark:hover { text-decoration: underline; }
+.mobile-actions { display: none; }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
 
 .button {
   display: inline-flex;
@@ -94,7 +106,7 @@ a:hover { text-decoration-thickness: .15em; }
 .button-small { min-height: 2.5rem; padding: .35rem .75rem; }
 .button-primary { background: var(--accent); color: var(--white); }
 .button-primary:hover { background: var(--dark); }
-.button span { font-size: .85em; font-weight: 500; }
+.button .file-type { font-size: .85em; font-weight: 500; }
 
 .hero {
   display: grid;
@@ -307,22 +319,98 @@ a:hover { text-decoration-thickness: .15em; }
 .contact .button-primary:hover { background: #e1f5bd; }
 .contact :focus-visible { outline-color: var(--lime); }
 
-.site-footer { padding-block: 1.25rem; border-top: 1px solid var(--line); }
+.site-footer { padding-block: var(--section-space) 1.25rem; }
+.footer-bottom { margin-top: clamp(2.5rem, 5vw, 4rem); padding-top: 1rem; border-top: 1px solid #3a5c4d; }
+.footer-bottom .nav-links { row-gap: 0; }
+.contact .colophon { margin: 0; color: #c0d5c8; font-size: .85rem; }
+.colophon a { color: var(--lime); font-weight: 600; }
 
 @media (max-width: 52rem) {
   .hero { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 38rem) {
-  :root { scroll-padding-top: 2rem; }
-  .site-header { position: static; }
-  .navigation { gap: .25rem 1rem; }
-  .navigation .nav-links { width: 100%; justify-content: space-between; gap: .25rem .65rem; }
-  .navigation .button span { display: none; }
   .role, .project-grid, .about-grid { grid-template-columns: minmax(0, 1fr); }
   .hero-profiles {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, max(8rem, 40%)), 1fr));
     gap: 0 1.4rem;
   }
+}
+
+/* Mobile header: the full nav needs about 38rem, so switch to the menu just before that */
+@media (max-width: 40rem) {
+  /* One row: name on the left, Resume and the menu button on the right */
+  .navigation { flex-wrap: nowrap; gap: 1rem; }
+  .mobile-actions { display: flex; align-items: center; gap: .5rem; }
+  .navigation .file-type {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .nav-links .nav-resume { display: none; }
+
+  .menu-toggle {
+    display: inline-grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: .5rem;
+    background: var(--white);
+    color: var(--ink);
+    cursor: pointer;
+  }
+  .menu-toggle[hidden] { display: none; }
+  .menu-toggle:hover { background: #e3efe5; }
+  .menu-toggle svg { fill: currentColor; }
+
+  /* Without JavaScript the links wrap below the name */
+  .navigation:not(.has-menu) { flex-wrap: wrap; }
+  .navigation:not(.has-menu) .nav-links { gap: 0 1.2rem; }
+
+  /* Dropdown panel under the header */
+  .has-menu .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: .25rem var(--gutter) .75rem;
+    border-bottom: 1px solid var(--line);
+    background: var(--paper);
+    box-shadow: 0 .75rem 1.5rem rgb(22 43 33 / .08);
+    font-size: 1rem;
+  }
+  .has-menu.menu-open .nav-links { display: flex; }
+  .has-menu .nav-links a + a { border-top: 1px solid var(--line); }
+  .has-menu .nav-links a { min-height: 3rem; }
+  .menu-toggle[aria-expanded="true"] .icon-menu,
+  .menu-toggle[aria-expanded="false"] .icon-close { display: none; }
+}
+
+@media print {
+  @page { margin: 1.5cm; }
+  body { background: #fff; font-size: 11pt; line-height: 1.5; }
+  .skip-link, .site-header, .hero .actions, .project-body .actions, .contact a[href$=".pdf"], .footer-bottom { display: none; }
+  .hero { display: block; padding-block: 0 1.5rem; }
+  .hero-profiles a::after, .contact a[href^="http"]::after { content: "(" attr(href) ")"; font-weight: 400; }
+  .highlights, .contact { background: none; color: var(--ink); box-shadow: none; }
+  .highlights { margin-top: 1.5rem; border: 1px solid var(--line); }
+  .highlights h2, .highlights a strong { color: var(--accent); }
+  .highlights small, .contact p { color: var(--muted); }
+  .highlights li + li { border-color: var(--line); }
+  .section { padding-block: 1.5rem; }
+  .experience, .about { border: 0; }
+  .role, .project, .highlights li, .toolkit, .contact-layout { break-inside: avoid; }
+  h2, h3, h4 { break-after: avoid; }
+  .contact .actions { flex-direction: column; align-items: flex-start; gap: 0; }
+  .contact .button { min-height: 0; padding: 0; border: 0; background: none; color: var(--ink); font-weight: 600; }
 }
