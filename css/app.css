@@ -13,6 +13,11 @@
   scroll-padding-top: 6rem;
 }
 
+/* Glide to anchor links, unless the visitor has asked for less motion */
+@media (prefers-reduced-motion: no-preference) {
+  :root { scroll-behavior: smooth; }
+}
+
 *, *::before, *::after { box-sizing: border-box; }
 
 body {
